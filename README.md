@@ -1,3 +1,3 @@
 # ALttPNG
 
-This is a wiki-only repository to act as documentation for alttpr.com
+This is a wiki-only repository to act as documentation while alttpr.com still points here.
